@@ -1,0 +1,7 @@
+# local preview of the README (tools/preview.py)
+preview.html
+
+# downloaded source images of the project cards (tools/make_assets.py --cards)
+tools/.cache/
+
+__pycache__/

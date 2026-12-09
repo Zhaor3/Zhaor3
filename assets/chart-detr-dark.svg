@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Faster R-CNN is more accurate; DETR is about twice as fast</title>
+<desc id="d">AP on KITTI: DETR 24.7, Faster R-CNN 27.8. AP on BDD100K: DETR 22.6, Faster R-CNN 34.7. Time per image on KITTI: DETR 40 ms, Faster R-CNN 93 ms. On BDD100K: DETR 48 ms, Faster R-CNN 100 ms.</desc>
+<rect x="0.5" y="0.5" width="719" height="239" rx="8" fill="none" stroke="#3d444d"/>
+<text x="28" y="40" font-size="18" fill="#f0f6fc" font-weight="600">Faster R-CNN is more accurate; DETR is about twice as fast</text>
+<text x="28" y="62" font-size="13.5" fill="#9198a1">Zero-shot with COCO weights on KITTI and BDD100K. Timed on one RTX 5070 Ti, batch size 1.</text>
+<rect x="28" y="80" width="11" height="11" rx="2" fill="#338ced"/>
+<text x="45" y="90" font-size="13" fill="#f0f6fc">DETR</text>
+<rect x="98.56" y="80" width="11" height="11" rx="2" fill="#6e7681"/>
+<text x="115.56" y="90" font-size="13" fill="#f0f6fc">Faster R-CNN</text>
+<text x="28" y="124" font-size="13" fill="#f0f6fc" font-weight="600">Accuracy: AP (%) <tspan fill="#9198a1" font-weight="400">higher is better</tspan></text>
+<text x="28" y="157.5" font-size="13" fill="#f0f6fc">KITTI</text>
+<path d="M104,138H217.325Q221.325,138 221.325,142V148Q221.325,152 217.325,152H104Z" fill="#338ced"/>
+<text x="228.325" y="149.5" font-size="12.5" fill="#f0f6fc" font-weight="600">24.7</text>
+<path d="M104,154H232.05Q236.05,154 236.05,158V164Q236.05,168 232.05,168H104Z" fill="#6e7681"/>
+<text x="243.05" y="165.5" font-size="12.5" fill="#f0f6fc" font-weight="600">27.8</text>
+<text x="28" y="201.5" font-size="13" fill="#f0f6fc">BDD100K</text>
+<path d="M104,182H207.35Q211.35,182 211.35,186V192Q211.35,196 207.35,196H104Z" fill="#338ced"/>
+<text x="218.35" y="193.5" font-size="12.5" fill="#f0f6fc" font-weight="600">22.6</text>
+<path d="M104,198H264.825Q268.825,198 268.825,202V208Q268.825,212 264.825,212H104Z" fill="#6e7681"/>
+<text x="275.825" y="209.5" font-size="12.5" fill="#f0f6fc" font-weight="600">34.7</text>
+<path d="M103.5,133V217" stroke="#656c76"/>
+<text x="380" y="124" font-size="13" fill="#f0f6fc" font-weight="600">Time per image (ms) <tspan fill="#9198a1" font-weight="400">lower is better</tspan></text>
+<text x="380" y="157.5" font-size="13" fill="#f0f6fc">KITTI</text>
+<path d="M456,138H521.091Q525.091,138 525.091,142V148Q525.091,152 521.091,152H456Z" fill="#338ced"/>
+<text x="532.091" y="149.5" font-size="12.5" fill="#f0f6fc" font-weight="600">40</text>
+<path d="M456,154H612.636Q616.636,154 616.636,158V164Q616.636,168 612.636,168H456Z" fill="#6e7681"/>
+<text x="623.636" y="165.5" font-size="12.5" fill="#f0f6fc" font-weight="600">93</text>
+<text x="380" y="201.5" font-size="13" fill="#f0f6fc">BDD100K</text>
+<path d="M456,182H534.909Q538.909,182 538.909,186V192Q538.909,196 534.909,196H456Z" fill="#338ced"/>
+<text x="545.909" y="193.5" font-size="12.5" fill="#f0f6fc" font-weight="600">48</text>
+<path d="M456,198H624.727Q628.727,198 628.727,202V208Q628.727,212 624.727,212H456Z" fill="#6e7681"/>
+<text x="635.727" y="209.5" font-size="12.5" fill="#f0f6fc" font-weight="600">100</text>
+<path d="M455.5,133V217" stroke="#656c76"/>
+</svg>

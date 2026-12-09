@@ -1,0 +1,31 @@
+{
+  "fetched": "2026-12-08",
+  "repos": {
+    "wheel-legged-sil-simulation": {
+      "Python": 3940579,
+      "C++": 2146271,
+      "PowerShell": 74763,
+      "C": 47254,
+      "JavaScript": 27466,
+      "Shell": 26808,
+      "Batchfile": 15375,
+      "HTML": 13552,
+      "Linker Script": 723
+    },
+    "tokenjar": {
+      "C++": 244250,
+      "C": 5017,
+      "HTML": 1462
+    },
+    "detr-driving-zero-shot": {
+      "Python": 269517,
+      "TeX": 34153,
+      "PowerShell": 25077
+    },
+    "portfolio": {
+      "TypeScript": 294682,
+      "CSS": 9965,
+      "JavaScript": 9382
+    }
+  }
+}
